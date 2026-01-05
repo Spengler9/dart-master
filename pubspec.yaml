@@ -1,0 +1,37 @@
+name: dart_master
+description: A comprehensive dart game app
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=2.19.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_design_icons_flutter: ^7.0.7296
+  flutter_svg: ^2.0.9
+  shared_preferences: ^2.2.2
+  image_picker: ^1.0.7 
+  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1  # NEU
+
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/logo.svg
+    
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "app_icon.png"
+  adaptive_icon_background: "#1A2C42"  # Deine App-Farbe
+  adaptive_icon_foreground: "app_icon.png"
+
